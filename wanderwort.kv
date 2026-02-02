@@ -1,0 +1,50 @@
+<WanderWortRoot>:
+    orientation: 'vertical'
+    padding: 25
+    spacing: 20
+    canvas.before:
+        Color:
+            rgba: 0.08, 0.09, 0.12, 1
+        Rectangle:
+            pos: self.pos
+            size: self.size
+
+    Label:
+        text: "WanderWort"
+        font_size: '38sp'
+        size_hint_y: 0.15
+        color: 0, 0.6, 1, 1
+
+    TextInput:
+        id: search_input
+        hint_text: "Введите слово..."
+        size_hint_y: 0.1
+        multiline: False
+        font_size: '22sp'
+        on_text_validate: root.handle_translation(self.text)
+
+    BoxLayout:
+        size_hint_y: 0.15
+        spacing: 15
+        Button:
+            text: "DE 🎤"
+            background_normal: ''
+            background_color: 0.8, 0.2, 0.2, 1
+            on_release: root.start_listening('de-DE')
+        Button:
+            text: "RU 🎤"
+            background_normal: ''
+            background_color: 0.2, 0.4, 0.8, 1
+            on_release: root.start_listening('ru-RU')
+
+    Label:
+        text: root.result_text
+        font_size: '32sp'
+        halign: 'center'
+        color: 1, 1, 0.6, 1
+
+    Label:
+        text: root.status_label
+        size_hint_y: 0.05
+        font_size: '14sp'
+        color: 0.4, 0.4, 0.4, 1

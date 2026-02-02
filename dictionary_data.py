@@ -1,0 +1,30 @@
+data = {
+    "hallo": "привет", "guten tag": "добрый день", "tschüss": "пока", "danke": "спасибо",
+    "bitte": "пожалуйста", "ja": "да", "nein": "нет", "entschuldigung": "извините",
+    "hilfe": "помощь", "verstehen": "понимать", "sprechen": "говорить", "name": "имя",
+    "bahnhof": "вокзал", "flughafen": "аэропорт", "zug": "поезд", "bus": "автобус",
+    "u-bahn": "метро", "taxi": "такси", "fahrkarte": "билет", "gleis": "путь",
+    "abfahrt": "отправление", "ankunft": "прибытие", "auto": "машина", "parkplatz": "парковка",
+    "hotel": "отель", "zimmer": "номер", "reservierung": "бронь", "schlüssel": "ключ",
+    "bad": "ванная", "dusche": "душ", "handtuch": "полотенце", "bett": "кровать",
+    "aufzug": "лифт", "frühstück": "завтрак", "quittung": "квитанция", "klimaanlage": "кондиционер",
+    "restaurant": "ресторан", "speisekarte": "меню", "wasser": "вода", "bier": "пиво",
+    "wein": "вино", "kaffee": "кофе", "tee": "чай", "milch": "молоко", "saft": "сок",
+    "fleisch": "мясо", "fisch": "рыба", "hähnchen": "курица", "gemüse": "овощи",
+    "obst": "фрукты", "brot": "хлеб", "suppe": "суп", "salat": "салат", "nachtisch": "десерт",
+    "rechnung": "счет", "trinkgeld": "чаевые", "lecker": "вкусно", "bestellen": "заказать",
+    "straße": "улица", "platz": "площадь", "zentrum": "центр", "museum": "музей",
+    "kirche": "церковь", "park": "парк", "kino": "кинотеатр", "theater": "театр",
+    "brücke": "мост", "bank": "банк", "geldautomat": "банкомат", "post": "почта",
+    "laden": "магазин", "supermarkt": "супермаркет", "preis": "цена", "teuer": "дорого",
+    "billig": "дешево", "rabatt": "скидка", "kasse": "касса", "tüte": "пакет",
+    "kleidung": "одежда", "schuhe": "обувь", "größe": "размер", "kaufen": "купить",
+    "arzt": "врач", "krankenhaus": "больница", "apotheke": "аптека", "medizin": "лекарство",
+    "schmerz": "боль", "fieber": "температура", "rezept": "рецепт", "unfall": "авария",
+    "null": "ноль", "eins": "один", "zwei": "два", "drei": "три", "vier": "четыре",
+    "fünf": "пять", "sechs": "шесть", "sieben": "семь", "acht": "восемь", "neun": "девять",
+    "zehn": "десять", "heute": "сегодня", "morgen": "завтра", "gestern": "вчера",
+    "uhr": "час", "minute": "минута", "tag": "день", "woche": "неделя", "monat": "месяц"
+}
+
+TOURIST_DICT = {"de_ru": data, "ru_de": {v: k for k, v in data.items()}}
